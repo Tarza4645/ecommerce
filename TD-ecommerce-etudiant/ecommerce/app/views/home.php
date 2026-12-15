@@ -128,12 +128,12 @@
                                 <div class="thumb">
                                     <div class="hover-content">
                                         <ul>
-                                            <li><a href="/produit/3"><i class="fa fa-eye"></i></a></li>
-                                            <li><a href="/produit/3"><i class="fa fa-star"></i></a></li>
-                                            <li><a href="/produit/3"><i class="fa fa-shopping-cart"></i></a></li>
+                                            <li><a href="/produit/1"><i class="fa fa-eye"></i></a></li>
+                                            <li><a href="/produit/1"><i class="fa fa-star"></i></a></li>
+                                            <li><a href="/produit/1"><i class="fa fa-shopping-cart"></i></a></li>
                                         </ul>
                                     </div>
-                                    <img src="/assets/images/men-01.jpg" alt="">
+                                    <a href="/produit/1"><img src="/assets/images/men-01.jpg" alt=""></a>
                                 </div>
                                 <div class="down-content">
                                     <h4>Classic Spring</h4>
@@ -151,12 +151,12 @@
                                 <div class="thumb">
                                     <div class="hover-content">
                                         <ul>
-                                            <li><a href="/produit/3"><i class="fa fa-eye"></i></a></li>
-                                            <li><a href="/produit/3"><i class="fa fa-star"></i></a></li>
-                                            <li><a href="/produit/3"><i class="fa fa-shopping-cart"></i></a></li>
+                                            <li><a href="/produit/4"><i class="fa fa-eye"></i></a></li>
+                                            <li><a href="/produit/4"><i class="fa fa-star"></i></a></li>
+                                            <li><a href="/produit/4"><i class="fa fa-shopping-cart"></i></a></li>
                                         </ul>
                                     </div>
-                                    <img src="/assets/images/men-02.jpg" alt="">
+                                    <a href="/produit/4"><img src="/assets/images/men-02.jpg" alt=""></a>
                                 </div>
                                 <div class="down-content">
                                     <h4>Air Force 1 X</h4>
@@ -174,12 +174,12 @@
                                 <div class="thumb">
                                     <div class="hover-content">
                                         <ul>
-                                            <li><a href="/produit/3"><i class="fa fa-eye"></i></a></li>
-                                            <li><a href="/produit/3"><i class="fa fa-star"></i></a></li>
-                                            <li><a href="/produit/3"><i class="fa fa-shopping-cart"></i></a></li>
+                                            <li><a href="/produit/2"><i class="fa fa-eye"></i></a></li>
+                                            <li><a href="/produit/2"><i class="fa fa-star"></i></a></li>
+                                            <li><a href="/produit/2"><i class="fa fa-shopping-cart"></i></a></li>
                                         </ul>
                                     </div>
-                                    <img src="/assets/images/men-03.jpg" alt="">
+                                    <a href="/produit/2"><img src="/assets/images/men-03.jpg" alt=""></a>
                                 </div>
                                 <div class="down-content">
                                     <h4>Love Nana ‘20</h4>
@@ -197,12 +197,12 @@
                                 <div class="thumb">
                                     <div class="hover-content">
                                         <ul>
-                                            <li><a href="/produit/3"><i class="fa fa-eye"></i></a></li>
-                                            <li><a href="/produit/3"><i class="fa fa-star"></i></a></li>
-                                            <li><a href="/produit/3"><i class="fa fa-shopping-cart"></i></a></li>
+                                            <li><a href="/produit/1"><i class="fa fa-eye"></i></a></li>
+                                            <li><a href="/produit/1"><i class="fa fa-star"></i></a></li>
+                                            <li><a href="/produit/1"><i class="fa fa-shopping-cart"></i></a></li>
                                         </ul>
                                     </div>
-                                    <img src="/assets/images/men-01.jpg" alt="">
+                                    <a href="/produit/1"><img src="/assets/images/men-01.jpg" alt=""></a>
                                 </div>
                                 <div class="down-content">
                                     <h4>Classic Spring</h4>
@@ -250,7 +250,7 @@
                                             <li><a href="/produit/3"><i class="fa fa-shopping-cart"></i></a></li>
                                         </ul>
                                     </div>
-                                    <img src="/assets/images/women-01.jpg" alt="">
+                                    <a href="/produit/3"><img src="/assets/images/women-01.jpg" alt=""></a>
                                 </div>
                                 <div class="down-content">
                                     <h4>New Green Jacket</h4>
@@ -268,12 +268,12 @@
                                 <div class="thumb">
                                     <div class="hover-content">
                                         <ul>
-                                            <li><a href="/produit/3"><i class="fa fa-eye"></i></a></li>
-                                            <li><a href="/produit/3"><i class="fa fa-star"></i></a></li>
-                                            <li><a href="/produit/3"><i class="fa fa-shopping-cart"></i></a></li>
+                                            <li><a href="/produit/5"><i class="fa fa-eye"></i></a></li>
+                                            <li><a href="/produit/5"><i class="fa fa-star"></i></a></li>
+                                            <li><a href="/produit/5"><i class="fa fa-shopping-cart"></i></a></li>
                                         </ul>
                                     </div>
-                                    <img src="/assets/images/women-02.jpg" alt="">
+                                    <a href="/produit/5"><img src="/assets/images/women-02.jpg" alt=""></a>
                                 </div>
                                 <div class="down-content">
                                     <h4>Classic Dress</h4>
@@ -296,7 +296,7 @@
                                             <li><a href="/produit/3"><i class="fa fa-shopping-cart"></i></a></li>
                                         </ul>
                                     </div>
-                                    <img src="/assets/images/women-03.jpg" alt="">
+                                    <a href="/produit/3"><img src="/assets/images/women-03.jpg" alt=""></a>
                                 </div>
                                 <div class="down-content">
                                     <h4>Spring Collection</h4>
@@ -314,12 +314,12 @@
                                 <div class="thumb">
                                     <div class="hover-content">
                                         <ul>
-                                            <li><a href="/produit/3"><i class="fa fa-eye"></i></a></li>
-                                            <li><a href="/produit/3"><i class="fa fa-star"></i></a></li>
-                                            <li><a href="/produit/3"><i class="fa fa-shopping-cart"></i></a></li>
+                                            <li><a href="/produit/5"><i class="fa fa-eye"></i></a></li>
+                                            <li><a href="/produit/5"><i class="fa fa-star"></i></a></li>
+                                            <li><a href="/produit/5"><i class="fa fa-shopping-cart"></i></a></li>
                                         </ul>
                                     </div>
-                                    <img src="/assets/images/women-01.jpg" alt="">
+                                    <a href="/produit/5"><img src="/assets/images/women-01.jpg" alt=""></a>
                                 </div>
                                 <div class="down-content">
                                     <h4>Classic Spring</h4>
@@ -362,12 +362,12 @@
                                 <div class="thumb">
                                     <div class="hover-content">
                                         <ul>
-                                            <li><a href="/produit/3"><i class="fa fa-eye"></i></a></li>
-                                            <li><a href="/produit/3"><i class="fa fa-star"></i></a></li>
-                                            <li><a href="/produit/3"><i class="fa fa-shopping-cart"></i></a></li>
+                                            <li><a href="/produit/6"><i class="fa fa-eye"></i></a></li>
+                                            <li><a href="/produit/6"><i class="fa fa-star"></i></a></li>
+                                            <li><a href="/produit/6"><i class="fa fa-shopping-cart"></i></a></li>
                                         </ul>
                                     </div>
-                                    <img src="/assets/images/kid-01.jpg" alt="">
+                                    <a href="/produit/6"><img src="/assets/images/kid-01.jpg" alt=""></a>
                                 </div>
                                 <div class="down-content">
                                     <h4>School Collection</h4>
@@ -385,12 +385,12 @@
                                 <div class="thumb">
                                     <div class="hover-content">
                                         <ul>
-                                            <li><a href="/produit/3"><i class="fa fa-eye"></i></a></li>
-                                            <li><a href="/produit/3"><i class="fa fa-star"></i></a></li>
-                                            <li><a href="/produit/3"><i class="fa fa-shopping-cart"></i></a></li>
+                                            <li><a href="/produit/6"><i class="fa fa-eye"></i></a></li>
+                                            <li><a href="/produit/6"><i class="fa fa-star"></i></a></li>
+                                            <li><a href="/produit/6"><i class="fa fa-shopping-cart"></i></a></li>
                                         </ul>
                                     </div>
-                                    <img src="/assets/images/kid-02.jpg" alt="">
+                                    <a href="/produit/6"><img src="/assets/images/kid-02.jpg" alt=""></a>
                                 </div>
                                 <div class="down-content">
                                     <h4>Summer Cap</h4>
@@ -408,12 +408,12 @@
                                 <div class="thumb">
                                     <div class="hover-content">
                                         <ul>
-                                            <li><a href="/produit/3"><i class="fa fa-eye"></i></a></li>
-                                            <li><a href="/produit/3"><i class="fa fa-star"></i></a></li>
-                                            <li><a href="/produit/3"><i class="fa fa-shopping-cart"></i></a></li>
+                                            <li><a href="/produit/6"><i class="fa fa-eye"></i></a></li>
+                                            <li><a href="/produit/6"><i class="fa fa-star"></i></a></li>
+                                            <li><a href="/produit/6"><i class="fa fa-shopping-cart"></i></a></li>
                                         </ul>
                                     </div>
-                                    <img src="/assets/images/kid-03.jpg" alt="">
+                                    <a href="/produit/6"><img src="/assets/images/kid-03.jpg" alt=""></a>
                                 </div>
                                 <div class="down-content">
                                     <h4>Classic Kid</h4>
@@ -431,12 +431,12 @@
                                 <div class="thumb">
                                     <div class="hover-content">
                                         <ul>
-                                            <li><a href="/produit/3"><i class="fa fa-eye"></i></a></li>
-                                            <li><a href="/produit/3"><i class="fa fa-star"></i></a></li>
-                                            <li><a href="/produit/3"><i class="fa fa-shopping-cart"></i></a></li>
+                                            <li><a href="/produit/6"><i class="fa fa-eye"></i></a></li>
+                                            <li><a href="/produit/6"><i class="fa fa-star"></i></a></li>
+                                            <li><a href="/produit/6"><i class="fa fa-shopping-cart"></i></a></li>
                                         </ul>
                                     </div>
-                                    <img src="/assets/images/kid-01.jpg" alt="">
+                                    <a href="/produit/6"><img src="/assets/images/kid-01.jpg" alt=""></a>
                                 </div>
                                 <div class="down-content">
                                     <h4>Classic Spring</h4>

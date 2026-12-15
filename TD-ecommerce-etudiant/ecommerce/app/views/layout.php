@@ -29,6 +29,7 @@
     <?= $footer ?>
 
     <script src="/assets/js/jquery-2.1.0.min.js"></script>
+    <script src="/assets/js/quantity.js"></script>
     <script src="/assets/js/popper.js"></script>
     <script src="/assets/js/bootstrap.min.js"></script>
     <script src="/assets/js/owl-carousel.js"></script>
