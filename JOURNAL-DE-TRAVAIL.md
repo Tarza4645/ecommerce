@@ -15,7 +15,7 @@
 | Date du TD                                                   | 15/12/26    |
 | Dépôt Git (URL)                                            | https://... |
 | Branche rendue                                               | `main`      |
-| Dernier commit rendu (hash)                                  |             |
+| Dernier commit rendu (hash)                                  | github      |
 | Lien vers le dépôt public ou accès donné à l'enseignant |             |
 
 ### Membres du groupe
@@ -37,9 +37,9 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche                                                           | Responsable principal | Aide apportée par                    | Statut | Commits (hash courts) |
 | ------ | ---------------------------------------------------------------- | --------------------- | ------------------------------------- | ------ | --------------------- |
-| 0      | Installation FlightPHP, layout, header, footer, chemins`/assets` | 5106,4645             | 4645 (index.php) <br /> / 5106(le reste) | fait   |                       |
+| 0      | Installation FlightPHP, layout, header, footer, chemins`/assets` | 5106,4645             | 4645 (index.php)<br />/5106(le reste) | fait   |                       |
 | 1      | Table`categorie`, menu issu de la base                           | 4645                  |                                       | fait   |                       |
-| 2      | Table`produit`, liste des produits d'une catégorie              |                       |                                       |        |                       |
+| 2      | Table`produit`, liste des produits d'une catégorie              | 4645                  |                                       | fait   |                       |
 | 3      | Fiche produit                                                    |                       |                                       |        |                       |
 | 4      | Backoffice : ajout et liste                                      |                       |                                       |        |                       |
 | 5      | Backoffice : modification                                        |                       |                                       |        |                       |
@@ -53,12 +53,16 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 Une entrée par séance de travail et par personne. Écrire l'entrée au moment du travail.
 
 
-| Date                 | Début | Fin   | Auteur      | Étape | Travail réalisé                                                      | Fichiers touchés                                                             | Commit(s) | Résultat (OK, partiel, bloqué) |
-| -------------------- | ------ | ----- | ----------- | ------ | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------- | --------- | -------------------------------- |
-| *Exemple* 15/12/2026 | 08:30  | 09:10 | Prénom NOM | 1      | Création de`categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK                               |
-|                      |        |       |             |        |                                                                        |                                                                               |           |                                  |
-|                      |        |       |             |        |                                                                        |                                                                               |           |                                  |
-|                      |        |       |             |        |                                                                        |                                                                               |           |                                  |
+| Date       | Début | Fin   | Auteur | Étape | Travail réalisé                                                                                                                                                                                                                                                                     | Fichiers touchés   | Commit(s) | Résultat (OK, partiel, bloqué) |
+| ---------- | ------ | ----- | ------ | ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------- | --------- | -------------------------------- |
+| 15/12/2026 | 15:10  | 15:30 | 4645   | 0      | Création de`sql/schema.sql` : table `categorie` (id, nom) avec les 3 catégories de départ (Men's, Women's, Kid's). Ajout de la table `produit` avec clé étrangère vers `categorie` et 6 produits de test.Création de`categorie`, fonction `liste_categories()`, menu en boucle | sql/shema.sql       |           | OK                               |
+| 15/12/2026 | 15:30  | 15:35 | 4645   | 0      | Génération de la base SQLite`data/shop.db` à partir du script, après installation de `sqlite3`. Lancement du serveur local avec `php -S localhost:8006 -t public`.                                                                                                                | data/shop.db        |           | OK                               |
+| 15/12/2026 | 15:10  | 15:20 | 5106   | 0      | Installation FlightPHP, layout, header, footer, chemins`/assets`                                                                                                                                                                                                                      | tout                |           | OK                               |
+| 15/12/2026 | 15:10  | 15:12 | 4645   | 0      | Creation de l'index dans /public,                                                                                                                                                                                                                                                     | index.php           |           | OK                               |
+| 15/12/2026 | 15:40  | 16    | 5106   | 1      | Creation home.php avec le contenu de la page d'accueil (bannière, sections).<br />et layout.php, partials/header.php et partials/footer.php à partir de index.html                                                                                                                 |                     |           | OK                               |
+| 15/12/2026 | 16     | 16:15 | 4645   | 2      | Creation table produit dans /sql/shema.sql                                                                                                                                                                                                                                            | sql/shema.sql       |           | OK                               |
+| 15/12/2026 | 16     | 16:25 | 5106   | 2      | Creation Fonction produits_par_categorie($idCategorie) dans app/models/produit.php et Route /categorie/@id qui appelle la fonction ;Vue produits.php : boucle sur les produits, reprise du bloc .item du template.                                                                  | /models/produit.php |           | OK                               |
+| 15/12/2026 | 16     | 16:25 | 5106   | 3      | Creation page fiche.php                                                                                                                                                                                                                                                               | views/fiche.php     |           | OK                               |
 
 ---
 
@@ -70,16 +74,16 @@ Un bloc par prompt. Copier le modèle.
 
 ### Prompt n° 1
 
-- **Date et heure :**
-- **Auteur :** Prénom NOM
-- **Outil et modèle :** (exemple : Claude Sonnet, ChatGPT, GitHub Copilot)
-- **Étape concernée :**
-- **Objectif visé :**
+- **Date et heure : 16**
+- **Auteur :** RASOAMANANA Toky Lovatiana Manoa
+- **Outil et modèle :**  GITHUB Copilot
+- **Étape concernée : etape 2**
+- **Objectif visé : rapidite**
 
 **Prompt envoyé :**
 
 ```text
-(coller ici le prompt complet)
+Guide moi avec les etapes pour inserer les dossiers qu on a besoin pour ce projet, etape par etape
 ```
 
 **Réponse de l'IA (résumé en 2 à 5 lignes) :**
@@ -172,14 +176,14 @@ git shortlog -sne --all
 
 | Étape | Terminé (oui, partiel, non) | Reste à faire ou limites connues |
 | ------ | ---------------------------- | --------------------------------- |
-| 0      |                              |                                   |
-| 1      |                              |                                   |
-| 2      |                              |                                   |
-| 3      |                              |                                   |
-| 4      |                              |                                   |
-| 5      |                              |                                   |
-| 6      |                              |                                   |
-| 7      |                              |                                   |
+| 0      | oui                          |                                   |
+| 1      | oui                          |                                   |
+| 2      | oui                          |                                   |
+| 3      | partiel                      |                                   |
+| 4      | non                          |                                   |
+| 5      | non                          |                                   |
+| 6      | non                          |                                   |
+| 7      | non                          |                                   |
 
 ---
 
